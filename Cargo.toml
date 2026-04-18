@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "programs/shadowgrid",
+    "circuits/shadowgrid-mpc"
+]
+resolver = "2"
+
+[profile.release]
+overflow-checks = true

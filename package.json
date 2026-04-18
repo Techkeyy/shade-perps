@@ -1,0 +1,16 @@
+{
+  "name": "shade",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": ["client", "frontend"],
+  "scripts": {
+    "build:client": "pnpm --filter client build",
+    "build:frontend": "pnpm --filter frontend build",
+    "dev": "pnpm --filter frontend dev",
+    "test": "anchor test"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "prettier": "^3.2.0"
+  }
+}

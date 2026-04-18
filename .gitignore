@@ -1,0 +1,8 @@
+node_modules/
+target/
+.env
+dist/
+.anchor/
+test-ledger/
+*.so
+*.keypair

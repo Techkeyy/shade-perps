@@ -1,0 +1,8 @@
+[package]
+name = "shadowgrid-mpc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+borsh = { version = "1", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
